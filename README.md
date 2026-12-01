@@ -1,16 +1,13 @@
-## Hi there 👋
+### yo, i'm Mad4rc4deO 👋
 
-<!--
-**Mad4rc4deO/Mad4rc4deO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer interested in simple tools and pragmatic development. Based in Malaysia.
 
-Here are some ideas to get you started:
+- happy to pair on open-source stuff
+- currently deep in serverless
+- rewrites it once, then leaves it alone
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="99%" src="https://github-profile-trophy.vercel.app/?username=Mad4rc4deO&theme=highcontrast&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
+
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mad4rc4deO&layout=compact&langs_count=8&hide_border=true&theme=highcontrast" alt="Top languages" />
+
+<img src="https://img.shields.io/badge/React-39d353?style=for-the-badge&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Express-39d353?style=for-the-badge&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Node.js-39d353?style=for-the-badge&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/TypeScript-39d353?style=for-the-badge&logoColor=white" alt="TypeScript" />
